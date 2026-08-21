@@ -1,0 +1,41 @@
+!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de troco</title>
+</head>
+<body>
+
+    <h1>Troco Verificado</h1>
+    <p>Calcule o troco da sua compra.</p>
+
+    <div>
+        <label for="preco">Digite o preço unitário do produto:</label>
+        <input type="number" id="preco" placeholder="Preço do produto">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="quantidade">Digite a quantidade comprada:</label>
+        <input type="number" id="quantidade" placeholder="Quantidade">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="dinheiro">Digite o dinheiro recebido:</label>
+        <input type="number" id="dinheiro" placeholder="Dinheiro recebido">
+    </div>
+
+    <br>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
